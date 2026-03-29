@@ -351,5 +351,5 @@ Desarrollado como una solución empresarial completa para gestión de almacenes.
 ---
 
 **Versión:** 1.0.0  
-**Última actualización:** 2024
+**Última actualización:** 2026
 
